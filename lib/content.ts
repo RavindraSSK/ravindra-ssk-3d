@@ -115,14 +115,13 @@ export const projects: Project[] = [
   {
     id: "uqroute",
     title: "UQRoute",
-    subtitle: "Uncertainty-gated small-model routing for LLM tool calling",
-    year: "Sep 2026 — M.S. Capstone",
-    status: "In progress",
+    subtitle: "Uncertainty-gated routing & recovery for LLM tool calling",
+    year: "Fall 2026 — M.S. Capstone",
     description:
-      "Serves tool-calling requests with small open-weight models and escalates only the uncertain calls to a 14B fallback. Confidence comes from token log-probabilities and multi-sample tool-call disagreement. The goal is 20% lower cost per successful task while keeping 95% of the 14B model's success rate.",
-    metrics: ["Target −20% cost", "≥95% of 14B success", "3,721 eval cases"],
-    stack: ["Python", "PyTorch", "vLLM", "Qwen2.5 / Llama-3.2", "LangGraph", "MCP", "FastAPI"],
-    href: "https://github.com/RavindraSSK",
+      "After a tool call fails, a small model retries; its own token-level uncertainty decides whether the retry goes to a 14B fallback. Beat matched-random escalation on 3 benchmarks with 21–79% fewer fallback calls than always escalating.",
+    metrics: ["+2.4–2.9 pp vs random", "21–79% fewer fallback calls", "3 benchmarks"],
+    stack: ["Python", "vLLM", "PyTorch", "FastAPI", "Docker", "Cluster bootstrap"],
+    href: "https://github.com/RavindraSSK/uqroute-tc",
   },
   {
     id: "meditrust",
