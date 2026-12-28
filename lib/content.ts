@@ -13,7 +13,7 @@ export const profile = {
   /** Living-photo loop for the About card, e.g. "/images/portrait-loop.mp4". null = still photo. */
   portraitVideo: null as string | null,
   links: {
-    linkedin: "https://www.linkedin.com/in/ravindra-ssk-medicharla-45ba44123/",
+    linkedin: "https://www.linkedin.com/in/ravindrassk/",
     github: "https://github.com/RavindraSSK",
     researchgate: "https://www.researchgate.net/profile/Ravindra-Ssk-Medicharla",
     portfolio: "https://ravindrassk.com/portfolio",
